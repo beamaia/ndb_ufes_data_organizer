@@ -1,0 +1,9 @@
+ndb_diagnosis,patch_label,patches,relation,share_of_diagnosis
+Leukoplakia without dysplasia,Leukoplakia without dysplasia,263,match,0.3997
+Leukoplakia without dysplasia,Leukoplakia with dysplasia,395,patch_more_severe,0.6003
+Leukoplakia with dysplasia,Leukoplakia without dysplasia,298,patch_less_severe,0.3191
+Leukoplakia with dysplasia,Leukoplakia with dysplasia,582,match,0.6231
+Leukoplakia with dysplasia,OSCC,54,patch_more_severe,0.0578
+OSCC,Leukoplakia without dysplasia,65,patch_less_severe,0.0428
+OSCC,Leukoplakia with dysplasia,522,patch_less_severe,0.3436
+OSCC,OSCC,932,match,0.6136

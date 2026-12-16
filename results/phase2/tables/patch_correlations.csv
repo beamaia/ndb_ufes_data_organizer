@@ -1,0 +1,7 @@
+variable,patch label,NDB-UFES diagnosis,gender,age group,morphology cluster,SAB folder
+patch label,1.0,0.462,0.363,0.206,0.301,0.753
+NDB-UFES diagnosis,0.462,1.0,0.252,0.232,0.312,0.837
+gender,0.363,0.252,1.0,0.165,0.272,0.414
+age group,0.206,0.232,0.165,1.0,0.076,0.32
+morphology cluster,0.301,0.312,0.272,0.076,1.0,0.444
+SAB folder,0.753,0.837,0.414,0.32,0.444,1.0

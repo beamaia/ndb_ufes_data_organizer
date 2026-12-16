@@ -1,0 +1,33 @@
+histopath_id,picture_group,sab_folders,ndb_diagnosis,n_patches,patch_diagnoses,group_conflicts
+hp_440f8b71f2c3,hp_4aa957089a11,leucoplasia,Leukoplakia without dysplasia,13,Leukoplakia without dysplasia: 13,patch_labels_differ_in_group
+hp_4aa957089a11,hp_4aa957089a11,leucoplasia,Leukoplakia without dysplasia,9,Leukoplakia with dysplasia: 6; Leukoplakia without dysplasia: 3,patch_labels_differ_in_group
+hp_33e617819ad9,hp_54824458033a,leucoplasia,Leukoplakia without dysplasia,17,Leukoplakia without dysplasia: 9; Leukoplakia with dysplasia: 8,patch_labels_differ_in_group
+hp_54824458033a,hp_54824458033a,leucoplasia,Leukoplakia without dysplasia,12,Leukoplakia with dysplasia: 9; Leukoplakia without dysplasia: 3,patch_labels_differ_in_group
+hp_072cc5a5edfd,hp_5eaeae7b383c,leucoplasia,Leukoplakia without dysplasia,12,Leukoplakia with dysplasia: 10; Leukoplakia without dysplasia: 2,patch_labels_differ_in_group
+hp_5eaeae7b383c,hp_5eaeae7b383c,leucoplasia,Leukoplakia without dysplasia,6,Leukoplakia without dysplasia: 6,patch_labels_differ_in_group
+hp_3caeb572a12e,hp_a021bdf9977a,leucoplasia,Leukoplakia without dysplasia,4,Leukoplakia without dysplasia: 3; Leukoplakia with dysplasia: 1,patch_labels_differ_in_group
+hp_a021bdf9977a,hp_a021bdf9977a,leucoplasia,Leukoplakia without dysplasia,18,Leukoplakia with dysplasia: 10; Leukoplakia without dysplasia: 8,patch_labels_differ_in_group
+hp_7248d91a43ff,hp_a1453e364622,leucoplasia,Leukoplakia without dysplasia,14,Leukoplakia with dysplasia: 14,patch_labels_differ_in_group
+hp_a1453e364622,hp_a1453e364622,leucoplasia,Leukoplakia without dysplasia,10,Leukoplakia without dysplasia: 10,patch_labels_differ_in_group
+hp_5eaf2f105388,hp_a699fd6d6733,leucoplasia,Leukoplakia with dysplasia,6,Leukoplakia with dysplasia: 4; Leukoplakia without dysplasia: 2,patch_labels_differ_in_group
+hp_a699fd6d6733,hp_a699fd6d6733,leucoplasia,Leukoplakia with dysplasia,18,Leukoplakia without dysplasia: 9; Leukoplakia with dysplasia: 9,patch_labels_differ_in_group
+hp_1866adaae47a,hp_ab9b03c0304d,leucoplasia,Leukoplakia without dysplasia,16,Leukoplakia with dysplasia: 16,patch_labels_differ_in_group
+hp_ab9b03c0304d,hp_ab9b03c0304d,leucoplasia,Leukoplakia without dysplasia,8,Leukoplakia without dysplasia: 4; Leukoplakia with dysplasia: 4,patch_labels_differ_in_group
+hp_82ace5e51785,hp_b240305d0f8e,carcinoma,OSCC,15,OSCC: 15,patch_labels_differ_in_group
+hp_b240305d0f8e,hp_b240305d0f8e,carcinoma,OSCC,20,Leukoplakia with dysplasia: 20,patch_labels_differ_in_group
+hp_0a1938f59c3c,hp_bc0433ba4a4b,leucoplasia,Leukoplakia without dysplasia,13,Leukoplakia with dysplasia: 13,patch_labels_differ_in_group
+hp_bc0433ba4a4b,hp_bc0433ba4a4b,leucoplasia,Leukoplakia without dysplasia,14,Leukoplakia without dysplasia: 14,patch_labels_differ_in_group
+hp_925185d1ced4,hp_c27b47a9f9fd,carcinoma,OSCC,17,Leukoplakia with dysplasia: 16; Leukoplakia without dysplasia: 1,patch_labels_differ_in_group
+hp_c27b47a9f9fd,hp_c27b47a9f9fd,carcinoma,OSCC,15,OSCC: 11; Leukoplakia with dysplasia: 4,patch_labels_differ_in_group
+hp_91998aeaf511,hp_c313973f026a,leucoplasia,Leukoplakia with dysplasia,13,Leukoplakia without dysplasia: 13,patch_labels_differ_in_group
+hp_c313973f026a,hp_c313973f026a,leucoplasia,Leukoplakia with dysplasia,16,Leukoplakia with dysplasia: 16,patch_labels_differ_in_group
+hp_0ec3bd2732f0,hp_df3971f08c60,leucoplasia,Leukoplakia without dysplasia,19,Leukoplakia without dysplasia: 19,patch_labels_differ_in_group
+hp_df3971f08c60,hp_df3971f08c60,leucoplasia,Leukoplakia without dysplasia,12,Leukoplakia with dysplasia: 12,patch_labels_differ_in_group
+hp_8a344739b162,hp_e187349b9591,carcinoma,OSCC,20,OSCC: 20,patch_labels_differ_in_group
+hp_e187349b9591,hp_e187349b9591,carcinoma,OSCC,20,Leukoplakia with dysplasia: 20,patch_labels_differ_in_group
+hp_86a04413492c,hp_eb7e97ae9b6d,carcinoma,OSCC,20,Leukoplakia with dysplasia: 12; OSCC: 8,patch_labels_differ_in_group
+hp_eb7e97ae9b6d,hp_eb7e97ae9b6d,carcinoma,OSCC,20,OSCC: 11; Leukoplakia with dysplasia: 9,patch_labels_differ_in_group
+hp_5523eea3590f,hp_f5890876b7a5,leucoplasia,Leukoplakia without dysplasia,17,Leukoplakia with dysplasia: 17,patch_labels_differ_in_group
+hp_f5890876b7a5,hp_f5890876b7a5,leucoplasia,Leukoplakia without dysplasia,19,Leukoplakia without dysplasia: 12; Leukoplakia with dysplasia: 7,patch_labels_differ_in_group
+hp_44699c3a8231,hp_f9d6e9595430,leucoplasia,Leukoplakia without dysplasia,12,Leukoplakia with dysplasia: 11; Leukoplakia without dysplasia: 1,patch_labels_differ_in_group
+hp_f9d6e9595430,hp_f9d6e9595430,leucoplasia,Leukoplakia without dysplasia,3,Leukoplakia without dysplasia: 3,patch_labels_differ_in_group

@@ -1,0 +1,7 @@
+fold_set,shared_area_at_least,pairs,pairs_in_different_folds,share_in_different_folds,patches,patches_with_neighbour,patches_in_different_folds
+new folds,25%,5807,0,0.0,3108,3003,0
+new folds,50%,2529,0,0.0,3108,2479,0
+new folds,75%,610,0,0.0,3108,1011,0
+original folds,25%,5827,4882,0.8378,3111,3006,2939
+original folds,50%,2538,2113,0.8325,3111,2482,2254
+original folds,75%,613,514,0.8385,3111,1017,871

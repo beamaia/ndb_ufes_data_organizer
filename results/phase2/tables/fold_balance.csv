@@ -1,0 +1,29 @@
+fold_set,variable,value,spread_points
+new folds,patch label,Leukoplakia with dysplasia,3.7
+new folds,patch label,Leukoplakia without dysplasia,4.0
+new folds,patch label,OSCC,5.6
+new folds,NDB-UFES diagnosis,Leukoplakia with dysplasia,6.7
+new folds,NDB-UFES diagnosis,Leukoplakia without dysplasia,2.8
+new folds,NDB-UFES diagnosis,OSCC,6.6
+new folds,gender,F,5.3
+new folds,gender,M,5.3
+new folds,age group,0,12.0
+new folds,age group,1,8.9
+new folds,age group,2,9.0
+new folds,morphology cluster,0,3.9
+new folds,morphology cluster,1,3.4
+new folds,morphology cluster,2,2.6
+original folds,patch label,Leukoplakia with dysplasia,2.0
+original folds,patch label,Leukoplakia without dysplasia,1.0
+original folds,patch label,OSCC,1.8
+original folds,NDB-UFES diagnosis,Leukoplakia with dysplasia,3.7
+original folds,NDB-UFES diagnosis,Leukoplakia without dysplasia,4.5
+original folds,NDB-UFES diagnosis,OSCC,4.2
+original folds,gender,F,5.1
+original folds,gender,M,5.1
+original folds,age group,0,2.1
+original folds,age group,1,2.7
+original folds,age group,2,2.4
+original folds,morphology cluster,0,4.5
+original folds,morphology cluster,1,3.2
+original folds,morphology cluster,2,5.6

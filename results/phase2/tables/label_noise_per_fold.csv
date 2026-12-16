@@ -1,0 +1,13 @@
+fold_set,fold,patches,match,patch_less_severe,patch_more_severe,share_more_severe
+new folds,0,504,289,147,68,0.1349
+new folds,1,518,324,116,78,0.1506
+new folds,2,521,327,141,53,0.1017
+new folds,3,518,270,169,79,0.1525
+new folds,4,522,326,140,56,0.1073
+new folds,5,525,241,169,115,0.219
+original folds,0,516,302,133,81,0.157
+original folds,1,528,295,157,76,0.1439
+original folds,2,532,296,168,68,0.1278
+original folds,3,498,284,145,69,0.1386
+original folds,4,511,304,129,78,0.1526
+original folds,5,526,296,153,77,0.1464

@@ -1,0 +1,15 @@
+subset,unit,against,n,cramers_v,p_value
+all,patches,cluster,3111,0.97,
+all,patches,patch_diagnosis,3111,0.283,
+all,pictures,cluster,203,0.981,4.1395407548866506e-43
+all,pictures,ndb_diagnosis,203,0.021,0.9572307045181514
+all,patches,cluster within OSCC,986,0.952,
+all,patches,cluster within Dys+,1499,0.979,
+all,patches,cluster within Dys-,626,0.97,
+sift_backed,patches,cluster,1770,0.96,
+sift_backed,patches,patch_diagnosis,1770,0.228,
+sift_backed,pictures,cluster,113,0.983,1.9288567526630163e-24
+sift_backed,pictures,ndb_diagnosis,113,0.01,0.9946348798363306
+sift_backed,patches,cluster within OSCC,739,0.941,
+sift_backed,patches,cluster within Dys+,775,0.985,
+sift_backed,patches,cluster within Dys-,256,0.938,
